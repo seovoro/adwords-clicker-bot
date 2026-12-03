@@ -75,6 +75,10 @@ In our runs, 85 to 90 of every 100 clicks land and stay counted. The remaining 1
 
 No root. No unlocked bootloader. No custom ROM. Roughly 200 to 500 clicks a day per handset.
 
+## Where it runs
+
+Anywhere a SIM with mobile data works and Google serves ads — the handset follows your carrier, so clicks come from that country's Google domain. One country per handset at a time. Desktop mode covers 90+ countries with residential proxies.
+
 ## Setup
 
 1. Developer Options on — tap Build Number seven times
@@ -125,18 +129,6 @@ A new build goes out every week. Selector fixes, new countries, new features, be
 
 The [changelog](https://klikgun.com/changelog) is public. If a month goes by with no entry, you can see it.
 
-## Who runs this
-
-> **AR** — Pakistan
-> Set up in five minutes. Ran overnight, woke up to a full log and zero captchas.
-
-> **MK** — India
-> My CPC dropped once CTR moved. The comparison table is what sold me.
-
-> **JD** — UAE
-> The CSV log is the part I use most. Every click is there with a timestamp.
-
-## FAQ
 
 **Is my Google account safe?** No login is used. Nothing to ban.
 
