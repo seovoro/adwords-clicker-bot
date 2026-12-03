@@ -92,3 +92,35 @@ time,keyword,domain,city,browser,exit_ip,result
 2026-11-28T09:14:02,buy vpn,expressvpn.com,karachi,brave,39.xx.xx.12,counted
 2026-11-28T09:14:51,buy vpn,expressvpn.com,karachi,chrome,39.xx.xx.87,counted
 2026-11-28T09:15:33,buy vpn,nordvpn.com,karachi,uc,39.xx.xx.31,no_gclid
+## Pricing
+
+| Plan | Price | Notes |
+|---|---|---|
+| Trial | Free, 3 days | Full features, no card, one per PC |
+| Monthly | $193 / month | Both modes in the app |
+| Lifetime | $2500 one-time | All future updates free |
+| Managed | Ask on WhatsApp | We run it and watch it, you read the log |
+
+Card, UPI, bank transfer or crypto.
+
+## Support
+
+Not a ticket number. A real person on WhatsApp, around the clock, in your language. Any hour, any day. Every language. Remote setup. One thread, one person, until it works. Same-day fixes when Google changes the page. Free customization — ask for a feature, if it makes sense it ships.
+
+**WhatsApp [+44 7576 220681](https://wa.me/447576220681)**
+
+## Updates
+
+A new build every week. Free, for life, they install themselves. The [changelog](https://klikgun.com/changelog) is public.
+
+## FAQ
+
+**Is my Google account safe?** No login is used. Nothing to ban.
+
+**Do I need proxies?** Not in mobile mode. The carrier IP does the job.
+
+**How many clicks a day?** 200 to 500 per handset is normal.
+
+**What if it will not run on my PC?** Message before activating. If it cannot be made to run remotely, it is refunded.
+
+**Where does my data go?** Config and logs stay on your PC.
