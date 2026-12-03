@@ -87,11 +87,14 @@ Browsers self-install on the first run. The first round is slow; after that it l
 
 ## Log
 
-```csv
-time,keyword,domain,city,browser,exit_ip,result
-2026-11-28T09:14:02,buy vpn,expressvpn.com,karachi,brave,39.xx.xx.12,counted
-2026-11-28T09:14:51,buy vpn,expressvpn.com,karachi,chrome,39.xx.xx.87,counted
-2026-11-28T09:15:33,buy vpn,nordvpn.com,karachi,uc,39.xx.xx.31,no_gclid
+| time | keyword | domain | city | browser | exit IP | result |
+|---|---|---|---|---|---|---|
+| 09:14:02 | buy vpn | expressvpn.com | karachi | brave | 39.xx.xx.12 | counted |
+| 09:14:51 | buy vpn | expressvpn.com | karachi | chrome | 39.xx.xx.87 | counted |
+| 09:15:33 | buy vpn | nordvpn.com | karachi | uc | 39.xx.xx.31 | no_gclid |
+
+Every attempt lands in the log — clicked, skipped or captcha. Nothing hidden.
+
 ## Pricing
 
 | Plan | Price | Notes |
@@ -101,17 +104,37 @@ time,keyword,domain,city,browser,exit_ip,result
 | Lifetime | $2500 one-time | All future updates free |
 | Managed | Ask on WhatsApp | We run it and watch it, you read the log |
 
-Card, UPI, bank transfer or crypto.
+Card, UPI, bank transfer or crypto. Desktop mode is included in every plan — from $93/month, residential proxies you supply. See [pricing](https://klikgun.com/pricing).
 
 ## Support
 
-Not a ticket number. A real person on WhatsApp, around the clock, in your language. Any hour, any day. Every language. Remote setup. One thread, one person, until it works. Same-day fixes when Google changes the page. Free customization — ask for a feature, if it makes sense it ships.
+Not a ticket number. Not a form that disappears into a queue. A real person on WhatsApp, around the clock, in your language.
+
+- **Any hour, any day.** An install at midnight, a device reset on a Sunday, a run that stalls before a client deadline — someone picks it up.
+- **Every language.** Write in whatever language is yours. We reply in the same one. Hindi, Bengali, Arabic, Spanish, Portuguese — if nobody on shift reads it, it goes through translation and you still get an answer.
+- **Remote setup.** If the installer or the device fights you, we get on it with you and finish it.
+- **One thread, one person, until it works.** No reference numbers.
+- **Same-day fixes** when Google changes the page.
+- **Free customization.** Need a feature, a country, a tweak to how it behaves? Ask. If it makes sense it ships, and it costs you nothing.
 
 **WhatsApp [+44 7576 220681](https://wa.me/447576220681)**
 
 ## Updates
 
-A new build every week. Free, for life, they install themselves. The [changelog](https://klikgun.com/changelog) is public.
+A new build goes out every week. Selector fixes, new countries, new features, behaviour tweaks. Free, for life, and they install themselves — no updater to run, no new exe to hunt down.
+
+The [changelog](https://klikgun.com/changelog) is public. If a month goes by with no entry, you can see it.
+
+## Who runs this
+
+> **AR** — Pakistan
+> Set up in five minutes. Ran overnight, woke up to a full log and zero captchas.
+
+> **MK** — India
+> My CPC dropped once CTR moved. The comparison table is what sold me.
+
+> **JD** — UAE
+> The CSV log is the part I use most. Every click is there with a timestamp.
 
 ## FAQ
 
@@ -121,6 +144,14 @@ A new build every week. Free, for life, they install themselves. The [changelog]
 
 **How many clicks a day?** 200 to 500 per handset is normal.
 
-**What if it will not run on my PC?** Message before activating. If it cannot be made to run remotely, it is refunded.
+**Which countries?** Mobile follows the SIM — one country at a time. Desktop mode does 90+.
 
-**Where does my data go?** Config and logs stay on your PC.
+**What if it will not run on my PC?** Message before activating. If it cannot be made to run remotely on a supported Windows 10/11 machine, it is refunded — see [refund & licence](https://klikgun.com/refund).
+
+**Where does my data go?** Config and logs stay on your PC. Activation is the only network call.
+
+**Is there a trial?** 3 days, full features, no card, one per PC.
+
+---
+
+Ad positions in screenshots are for illustration. Trademarks belong to their owners.
