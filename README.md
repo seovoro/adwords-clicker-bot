@@ -89,15 +89,6 @@ Anywhere a SIM with mobile data works and Google serves ads — the handset foll
 
 Browsers self-install on the first run. The first round is slow; after that it loops. If any step fights you, message and we finish it together remotely.
 
-## Log
-
-| time | keyword | domain | city | browser | exit IP | result |
-|---|---|---|---|---|---|---|
-| 09:14:02 | buy vpn | expressvpn.com | karachi | brave | 39.xx.xx.12 | counted |
-| 09:14:51 | buy vpn | expressvpn.com | karachi | chrome | 39.xx.xx.87 | counted |
-| 09:15:33 | buy vpn | nordvpn.com | karachi | uc | 39.xx.xx.31 | no_gclid |
-
-Every attempt lands in the log — clicked, skipped or captcha. Nothing hidden.
 
 ## Pricing
 
